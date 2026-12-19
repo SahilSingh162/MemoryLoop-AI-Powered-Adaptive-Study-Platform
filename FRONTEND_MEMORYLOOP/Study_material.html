@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STUDY MATERIAL</title>
+    <link
+      rel="stylesheet"
+      href="C:\Users\sahil\OneDrive\Desktop\VScode\PROJECTS\MemoryLoop\FRONTEND_MEMORYLOOP\MemoryLoop.css"
+    />
+  </head>
+  <body>
+    <div class="MemoryLoop_material_parent0" id="MemoryLoop_material_parent0">
+      <div class="MemoryLoop_material_container1">
+        <h1 id="MemoryLoop_material_heading1">Study Materials</h1>
+
+        <p id="MemoryLoop_material_para1">
+          Transform your study materials into structured knowledge.
+        </p>
+
+        <select id="MemoryLoop_material_select1">
+          <option value="">Select Subject</option>
+          <option value="DS">Data Structures</option>
+          <option value="DBMS">Database Management</option>
+          <option value="OS">Operating Systems</option>
+          <option value="CN">Computer Networks</option>
+        </select>
+      </div>
+
+      <div class="MemoryLoop_material_container2">
+        <div class="MemoryLoop_material_container2_1">
+          <h2 id="MemoryLoop_material_heading2">Upload Material</h2>
+
+          <section id="MemoryLoop_material_section1">
+            <img
+              src="ML_img/img3.png"
+              id="MemoryLoop_material_img1"
+              alt="Upload study material"
+            />
+
+            <h3 id="MemoryLoop_material_heading3">
+              Upload your study material
+            </h3>
+
+            <p id="MemoryLoop_material_para2">
+              Choose your syllabus, course PDF or notes.
+            </p>
+
+            <input
+              type="file"
+              id="MemoryLoop_material_input1"
+              accept=".pdf,application/pdf"
+              aria-label="Choose study material PDF"
+            />
+
+            <p id="MemoryLoop_material_para3">Supported format: PDF</p>
+          </section>
+
+          <button id="MemoryLoop_material_btn1">
+            ✧ Extract Topics with AI
+          </button>
+        </div>
+
+        <div class="MemoryLoop_material_container2_2">
+          <section id="MemoryLoop_material_section2">
+            <h2 id="MemoryLoop_material_heading4">Extracted Topics</h2>
+
+            <span id="MemoryLoop_material_count"> 05 Topics </span>
+          </section>
+
+          <p id="MemoryLoop_material_para4">
+            Review and edit your topics before saving.
+          </p>
+
+          <div class="MemoryLoop_material_container3">
+            <div class="MemoryLoop_material_topic">
+              <span>01</span>
+              <input
+                type="text"
+                value="Introduction to Data Structures"
+                aria-label="Topic 1"
+              />
+              <button type="button" aria-label="Remove topic 1">×</button>
+            </div>
+
+            <div class="MemoryLoop_material_topic">
+              <span>02</span>
+              <input
+                type="text"
+                value="Arrays and Operations"
+                aria-label="Topic 2"
+              />
+              <button type="button" aria-label="Remove topic 2">×</button>
+            </div>
+
+            <div class="MemoryLoop_material_topic">
+              <span>03</span>
+              <input type="text" value="Linked Lists" aria-label="Topic 3" />
+              <button type="button" aria-label="Remove topic 3">×</button>
+            </div>
+
+            <div class="MemoryLoop_material_topic">
+              <span>04</span>
+              <input
+                type="text"
+                value="Stacks and Queues"
+                aria-label="Topic 4"
+              />
+              <button type="button" aria-label="Remove topic 4">×</button>
+            </div>
+
+            <div class="MemoryLoop_material_topic">
+              <span>05</span>
+              <input type="text" value="Time Complexity" aria-label="Topic 5" />
+              <button type="button" aria-label="Remove topic 5">×</button>
+            </div>
+          </div>
+
+          <button id="MemoryLoop_material_btn2">+ Add Missing Topic</button>
+
+          <button id="MemoryLoop_material_btn3">Confirm & Save Topics</button>
+        </div>
+      </div>
+
+      <div class="MemoryLoop_material_container4">
+        <h2 id="MemoryLoop_material_heading5">Previously Uploaded Materials</h2>
+
+        <div class="MemoryLoop_material_file">
+          <div class="MemoryLoop_material_pdf">PDF</div>
+
+          <section class="MemoryLoop_material_fileinfo">
+            <h3>Data_Structures_Unit1.pdf</h3>
+            <p>Data Structures · 8 Topics</p>
+          </section>
+
+          <button class="MemoryLoop_material_viewbtn">View</button>
+          <button
+            type="button"
+            class="MemoryLoop_material_deletebtn"
+            data-popup="MemoryLoop_delete_popup"
+            data-name="Data_Structures_Unit1.pdf"
+            data-type="PDF"
+          >
+            Delete
+          </button>
+        </div>
+
+        <div class="MemoryLoop_material_file">
+          <div class="MemoryLoop_material_pdf">PDF</div>
+
+          <section class="MemoryLoop_material_fileinfo">
+            <h3>Data_Structures_Unit2.pdf</h3>
+            <p>Data Structures · 12 Topics</p>
+          </section>
+
+          <button class="MemoryLoop_material_viewbtn">View</button>
+          <button
+            type="button"
+            class="MemoryLoop_material_deletebtn"
+            data-popup="MemoryLoop_delete_popup"
+            data-name="Data_Structures_Unit2.pdf"
+            data-type="PDF"
+          >
+            Delete
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="MemoryLoop_Popups.js"></script>
+  </body>
+</html>

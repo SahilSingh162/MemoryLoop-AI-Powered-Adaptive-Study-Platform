@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ADD SUBJECT</title>
+    <link
+      rel="stylesheet"
+      href="C:\Users\sahil\OneDrive\Desktop\VScode\PROJECTS\MemoryLoop\FRONTEND_MEMORYLOOP\MemoryLoop.css"
+    />
+  </head>
+  <body>
+    <div
+      class="MemoryLoop_addsubject_parent0"
+      id="MemoryLoop_addsubject_parent0"
+    >
+      <div class="MemoryLoop_addsubject_container1">
+        <h1>Add a New Subject</h1>
+        <p>Organise your syllabus and begin learning.</p>
+      </div>
+
+      <form
+        id="MemoryLoop_addsubject_form"
+        method="post"
+        enctype="multipart/form-data"
+      >
+        <div class="MemoryLoop_addsubject_container2">
+          <div class="MemoryLoop_addsubject_container2_1">
+            <h2>Subject Details</h2>
+
+            <section id="MemoryLoop_addsubject_section1">
+              <label for="MemoryLoop_addsubject_input1"> Subject Name </label>
+
+              <input
+                type="text"
+                id="MemoryLoop_addsubject_input1"
+                name="subject_name"
+                placeholder="Enter subject name"
+                required
+              />
+            </section>
+
+            <section id="MemoryLoop_addsubject_section2">
+              <label for="MemoryLoop_addsubject_input2">
+                Examination Date
+              </label>
+
+              <input
+                type="date"
+                id="MemoryLoop_addsubject_input2"
+                name="exam_date"
+                required
+              />
+            </section>
+
+            <section id="MemoryLoop_addsubject_section3">
+              <label for="MemoryLoop_addsubject_textarea1">
+                Subject Description (Optional)
+              </label>
+
+              <textarea
+                id="MemoryLoop_addsubject_textarea1"
+                name="description"
+                placeholder="Enter a short description"
+                rows="4"
+              ></textarea>
+            </section>
+
+            <section id="MemoryLoop_addsubject_section4">
+              <p>Subject Colour</p>
+
+              <div class="MemoryLoop_addsubject_container2_3">
+                <input
+                  type="radio"
+                  name="subject_colour"
+                  value="#b29cdb"
+                  style="accent-color: #b29cdb"
+                  aria-label="Purple"
+                  checked
+                />
+
+                <input
+                  type="radio"
+                  name="subject_colour"
+                  value="#94b9db"
+                  style="accent-color: #94b9db"
+                  aria-label="Blue"
+                />
+
+                <input
+                  type="radio"
+                  name="subject_colour"
+                  value="#a4c696"
+                  style="accent-color: #a4c696"
+                  aria-label="Green"
+                />
+
+                <input
+                  type="radio"
+                  name="subject_colour"
+                  value="#d3a3ba"
+                  style="accent-color: #d3a3ba"
+                  aria-label="Pink"
+                />
+
+                <input
+                  type="radio"
+                  name="subject_colour"
+                  value="#e8cb91"
+                  style="accent-color: #e8cb91"
+                  aria-label="Yellow"
+                />
+              </div>
+            </section>
+
+            <div class="MemoryLoop_addsubject_container2_4">
+              <div id="MemoryLoop_addsubject_book">
+                <span></span>
+
+                <h2 id="MemoryLoop_addsubject_initial">DS</h2>
+
+                <h3 id="MemoryLoop_addsubject_bookname">Data Structures</h3>
+
+                <hr />
+                <hr />
+              </div>
+
+              <p>Subject Book Preview</p>
+            </div>
+          </div>
+
+          <div class="MemoryLoop_addsubject_container2_2">
+            <h2>Study Materials & Topics</h2>
+
+            <section id="MemoryLoop_addsubject_section5">
+              <img src="ML_img/img3.png" alt="Study Materials" />
+
+              <h3>Upload PDF Files</h3>
+
+              <p>Select multiple PDF study materials.</p>
+
+              <input
+                type="file"
+                id="MemoryLoop_addsubject_input3"
+                name="files"
+                accept=".pdf,application/pdf"
+                multiple
+              />
+            </section>
+
+            <div id="MemoryLoop_addsubject_filelist">
+              <p>No files selected yet.</p>
+            </div>
+
+            <button type="button" id="MemoryLoop_addsubject_btn1">
+              Extract Topics with AI
+            </button>
+
+            <section id="MemoryLoop_addsubject_section6">
+              <h2>Review & Add Topics</h2>
+
+              <span id="MemoryLoop_addsubject_topiccount"> 0 Topics </span>
+            </section>
+
+            <p>Edit extracted topics or enter topics manually.</p>
+
+            <div id="MemoryLoop_addsubject_topiclist">
+              <section>
+                <span>01</span>
+
+                <input
+                  type="text"
+                  name="topics"
+                  placeholder="Enter topic name"
+                  aria-label="Topic 1"
+                />
+
+                <button type="button" aria-label="Remove topic 1">×</button>
+              </section>
+
+              <section>
+                <span>02</span>
+
+                <input
+                  type="text"
+                  name="topics"
+                  placeholder="Enter topic name"
+                  aria-label="Topic 2"
+                />
+
+                <button type="button" aria-label="Remove topic 2">×</button>
+              </section>
+
+              <section>
+                <span>03</span>
+
+                <input
+                  type="text"
+                  name="topics"
+                  placeholder="Enter topic name"
+                  aria-label="Topic 3"
+                />
+
+                <button type="button" aria-label="Remove topic 3">×</button>
+              </section>
+            </div>
+
+            <button type="button" id="MemoryLoop_addsubject_btn2">
+              + Manually Add Topic
+            </button>
+          </div>
+        </div>
+
+        <div class="MemoryLoop_addsubject_container3">
+          <button type="button" id="MemoryLoop_addsubject_btn3">Cancel</button>
+
+          <button type="button" id="MemoryLoop_addsubject_btn4">
+            Confirm & Create Subject
+          </button>
+        </div>
+
+        <p id="MemoryLoop_addsubject_message" role="status"></p>
+      </form>
+    </div>
+  </body>
+</html>

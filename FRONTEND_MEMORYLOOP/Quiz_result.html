@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QUIZ RESULT</title>
+  </head>
+  <body>
+    <div
+      class="MemoryLoop_quizresult_parent0"
+      id="MemoryLoop_quizresult_parent0"
+    >
+      <div class="MemoryLoop_quizresult_container1">
+        <h1>Your Quiz Results</h1>
+
+        <p id="MemoryLoop_quizresult_info">
+          Data Structures · Linked Lists · Medium Difficulty
+        </p>
+      </div>
+
+      <div class="MemoryLoop_quizresult_container2">
+        <div id="MemoryLoop_quizresult_circle">
+          <section>
+            <h1 id="MemoryLoop_quizresult_score">70%</h1>
+
+            <p>Final Score</p>
+          </section>
+        </div>
+
+        <section id="MemoryLoop_quizresult_section1">
+          <h2 id="MemoryLoop_quizresult_heading1">Good progress!</h2>
+
+          <p id="MemoryLoop_quizresult_feedback">
+            You answered 7 out of 10 questions correctly. Review your mistakes
+            to strengthen your understanding.
+          </p>
+
+          <p id="MemoryLoop_quizresult_time">
+            Quiz completed · 8 minutes 24 seconds
+          </p>
+        </section>
+      </div>
+
+      <div class="MemoryLoop_quizresult_container3">
+        <section style="background-color: #e5ddf5">
+          <span>▤</span>
+
+          <h2 id="MemoryLoop_quizresult_total">10</h2>
+
+          <p>Total Questions</p>
+        </section>
+
+        <section style="background-color: #e1edda">
+          <span>✓</span>
+
+          <h2 id="MemoryLoop_quizresult_correct">07</h2>
+
+          <p>Correct</p>
+        </section>
+
+        <section style="background-color: #f2dfe8">
+          <span>×</span>
+
+          <h2 id="MemoryLoop_quizresult_incorrect">02</h2>
+
+          <p>Incorrect</p>
+        </section>
+
+        <section style="background-color: #f4e8d0">
+          <span>◷</span>
+
+          <h2 id="MemoryLoop_quizresult_unattempted">01</h2>
+
+          <p>Unattempted</p>
+        </section>
+      </div>
+
+      <div class="MemoryLoop_quizresult_container4">
+        <div class="MemoryLoop_quizresult_container4_1">
+          <h2>Questions</h2>
+
+          <select
+            id="MemoryLoop_quizresult_select1"
+            aria-label="Filter questions"
+          >
+            <option value="all">All Questions</option>
+
+            <option value="correct">Correct Questions</option>
+
+            <option value="incorrect">Incorrect Questions</option>
+
+            <option value="unattempted">Unattempted Questions</option>
+          </select>
+
+          <div id="MemoryLoop_quizresult_questionlist">
+            <button type="button" data-question="1">
+              <h3 style="color: #68885e">✓ Question 1</h3>
+
+              <p>Which data structure contains connected nodes?</p>
+            </button>
+
+            <button
+              type="button"
+              data-question="3"
+              style="background-color: #e5ddf5"
+            >
+              <h3 style="color: #b36780">× Question 3</h3>
+
+              <p>
+                What is the worst-case search complexity of an unsorted linked
+                list?
+              </p>
+            </button>
+
+            <button type="button" data-question="8">
+              <h3 style="color: #b36780">× Question 8</h3>
+
+              <p>
+                What does the next reference of the last node in a non-circular
+                singly linked list contain?
+              </p>
+            </button>
+
+            <button type="button" data-question="10">
+              <h3 style="color: #a58b4c">◷ Question 10</h3>
+
+              <p>What is a doubly linked list?</p>
+            </button>
+          </div>
+        </div>
+
+        <div class="MemoryLoop_quizresult_container4_2">
+          <section id="MemoryLoop_quizresult_section2">
+            <span id="MemoryLoop_quizresult_questionnumber"> QUESTION 03 </span>
+
+            <span id="MemoryLoop_quizresult_status"> Incorrect </span>
+          </section>
+
+          <h2 id="MemoryLoop_quizresult_question">
+            What is the worst-case search complexity of an unsorted linked list?
+          </h2>
+
+          <section id="MemoryLoop_quizresult_answerbox">
+            <p>Your Answer</p>
+
+            <h3 id="MemoryLoop_quizresult_useranswer">O(1)</h3>
+          </section>
+
+          <section id="MemoryLoop_quizresult_section4">
+            <p>Correct Answer</p>
+
+            <h3 id="MemoryLoop_quizresult_correctanswer">O(n)</h3>
+          </section>
+
+          <section id="MemoryLoop_quizresult_section5">
+            <h3>AI Explanation</h3>
+
+            <p id="MemoryLoop_quizresult_explanation">
+              Searching may require traversing every node sequentially because
+              linked lists do not support direct indexed access.
+            </p>
+          </section>
+
+          <section id="MemoryLoop_quizresult_section6">
+            <button type="button" id="MemoryLoop_quizresult_btn1">
+              ← Previous
+            </button>
+
+            <button type="button" id="MemoryLoop_quizresult_btn2">
+              Next →
+            </button>
+          </section>
+        </div>
+      </div>
+
+      <div class="MemoryLoop_quizresult_container5">
+        <h2>Topics Needing Revision</h2>
+
+        <div id="MemoryLoop_quizresult_weaktopics">
+          <section>
+            <div>
+              <h3>Time Complexity</h3>
+
+              <p>Review the complexity of search operations.</p>
+            </div>
+
+            <button type="button">Revise →</button>
+          </section>
+
+          <section>
+            <div>
+              <h3>Linked List Operations</h3>
+
+              <p>Revise node references and list traversal.</p>
+            </div>
+
+            <button type="button">Revise →</button>
+          </section>
+        </div>
+      </div>
+
+      <div class="MemoryLoop_quizresult_container6">
+        <button type="button" id="MemoryLoop_quizresult_btn3">
+          Back to Quizzes
+        </button>
+
+        <button type="button" id="MemoryLoop_quizresult_btn4">
+          Retry Quiz →
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SUBJECTS</title>
+    <link
+      rel="stylesheet"
+      href="C:\Users\sahil\OneDrive\Desktop\VScode\PROJECTS\MemoryLoop\FRONTEND_MEMORYLOOP\MemoryLoop.css"
+    />
+  </head>
+  <body>
+    <div class="MemoryLoop_subject_parent0" id="MemoryLoop_subject_parent0">
+      <div class="MemoryLoop_subject_container1">
+        <section id="MemoryLoop_subject_section1">
+          <h1 id="MemoryLoop_subject_heading1">Your Learning Library</h1>
+
+          <p id="MemoryLoop_subject_para1">
+            Every subject holds a new opportunity to learn.
+          </p>
+        </section>
+
+        <button id="MemoryLoop_subject_btn1">+ Add Subject</button>
+      </div>
+
+      <div class="MemoryLoop_subject_container2">
+        <div class="MemoryLoop_subject_container3">
+          <div class="MemoryLoop_subject_book1">
+            <div class="MemoryLoop_subject_book purple_book">
+              <span class="MemoryLoop_subject_initial">DS</span>
+
+              <div class="MemoryLoop_subject_lines"></div>
+            </div>
+
+            <div class="MemoryLoop_subject_shelf"></div>
+
+            <h3>Data Structures</h3>
+            <p>Exam: 12 January</p>
+
+            <section class="MemoryLoop_subject_actions">
+              <button
+                type="button"
+                data-popup="MemoryLoop_editsubject_popup"
+                data-name="Data Structures"
+                data-date="2027-01-12"
+                data-colour="#b29cdb"
+              >
+                Edit
+              </button>
+
+              <button
+                type="button"
+                data-popup="MemoryLoop_delete_popup"
+                data-name="Data Structures"
+                data-type="Subject"
+              >
+                Delete
+              </button>
+            </section>
+          </div>
+
+          <div class="MemoryLoop_subject_book1">
+            <div class="MemoryLoop_subject_book blue_book">
+              <span class="MemoryLoop_subject_initial">DBMS</span>
+
+              <div class="MemoryLoop_subject_lines"></div>
+            </div>
+
+            <div class="MemoryLoop_subject_shelf"></div>
+
+            <h3>Database Management</h3>
+            <p>Exam: 18 January</p>
+          </div>
+
+          <div class="MemoryLoop_subject_book1">
+            <div class="MemoryLoop_subject_book green_book">
+              <span class="MemoryLoop_subject_initial">OS</span>
+
+              <div class="MemoryLoop_subject_lines"></div>
+            </div>
+
+            <div class="MemoryLoop_subject_shelf"></div>
+
+            <h3>Operating Systems</h3>
+            <p>Exam: 22 January</p>
+          </div>
+
+          <div class="MemoryLoop_subject_book1">
+            <div class="MemoryLoop_subject_book pink_book">
+              <span class="MemoryLoop_subject_initial">CN</span>
+
+              <div class="MemoryLoop_subject_lines"></div>
+            </div>
+
+            <div class="MemoryLoop_subject_shelf"></div>
+
+            <h3>Computer Networks</h3>
+            <p>Exam: 25 January</p>
+          </div>
+
+          <div class="MemoryLoop_subject_book1">
+            <button id="MemoryLoop_subject_btn2">
+              <span>+</span>
+              Add Subject
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <dialog
+      id="MemoryLoop_editsubject_popup"
+      aria-labelledby="MemoryLoop_editsubject_heading1"
+    >
+      <form id="MemoryLoop_editsubject_form">
+        <div class="MemoryLoop_editsubject_container1">
+          <h2 id="MemoryLoop_editsubject_heading1">Edit Your Subject</h2>
+
+          <button
+            type="button"
+            id="MemoryLoop_editsubject_btn1"
+            aria-label="Close"
+          >
+            ×
+          </button>
+        </div>
+
+        <div class="MemoryLoop_editsubject_container2">
+          <div class="MemoryLoop_editsubject_container2_1">
+            <div id="MemoryLoop_editsubject_book">
+              <span></span>
+
+              <h2 id="MemoryLoop_editsubject_initial">DS</h2>
+
+              <h3 id="MemoryLoop_editsubject_bookname">Data Structures</h3>
+
+              <hr />
+              <hr />
+            </div>
+
+            <p>Live Book Preview</p>
+          </div>
+
+          <div class="MemoryLoop_editsubject_container2_2">
+            <section id="MemoryLoop_editsubject_section1">
+              <label for="MemoryLoop_editsubject_input1"> Subject Name </label>
+
+              <input
+                type="text"
+                id="MemoryLoop_editsubject_input1"
+                name="subject_name"
+                value="Data Structures"
+                required
+              />
+            </section>
+
+            <section id="MemoryLoop_editsubject_section2">
+              <label for="MemoryLoop_editsubject_input2">
+                Examination Date
+              </label>
+
+              <input
+                type="date"
+                id="MemoryLoop_editsubject_input2"
+                name="exam_date"
+                value="2026-12-22"
+                required
+              />
+            </section>
+
+            <section id="MemoryLoop_editsubject_section3">
+              <label for="MemoryLoop_editsubject_textarea1">
+                Description
+              </label>
+
+              <textarea
+                id="MemoryLoop_editsubject_textarea1"
+                name="description"
+                rows="3"
+              >
+Data structures and algorithms.</textarea
+              >
+            </section>
+
+            <section id="MemoryLoop_editsubject_section4">
+              <p>Book Colour</p>
+
+              <div id="MemoryLoop_editsubject_colours">
+                <label style="background-color: #b29cdb">
+                  <input
+                    type="radio"
+                    name="subject_colour"
+                    value="#b29cdb"
+                    aria-label="Purple"
+                    checked
+                  />
+                </label>
+
+                <label style="background-color: #94b9db">
+                  <input
+                    type="radio"
+                    name="subject_colour"
+                    value="#94b9db"
+                    aria-label="Blue"
+                  />
+                </label>
+
+                <label style="background-color: #a4c696">
+                  <input
+                    type="radio"
+                    name="subject_colour"
+                    value="#a4c696"
+                    aria-label="Green"
+                  />
+                </label>
+
+                <label style="background-color: #d3a3ba">
+                  <input
+                    type="radio"
+                    name="subject_colour"
+                    value="#d3a3ba"
+                    aria-label="Pink"
+                  />
+                </label>
+
+                <label style="background-color: #e8cb91">
+                  <input
+                    type="radio"
+                    name="subject_colour"
+                    value="#e8cb91"
+                    aria-label="Yellow"
+                  />
+                </label>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <div class="MemoryLoop_editsubject_container3">
+          <button type="button" id="MemoryLoop_editsubject_btn2">Cancel</button>
+
+          <button type="button" id="MemoryLoop_editsubject_btn3">
+            Save Changes
+          </button>
+        </div>
+      </form>
+    </dialog>
+    <dialog
+      id="MemoryLoop_delete_popup"
+      aria-labelledby="MemoryLoop_delete_heading1"
+    >
+      <div class="MemoryLoop_delete_container1">
+        <button type="button" id="MemoryLoop_delete_btn1" aria-label="Close">
+          ×
+        </button>
+      </div>
+
+      <div class="MemoryLoop_delete_container2">
+        <section id="MemoryLoop_delete_section1">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 6H21" />
+
+            <path d="M8 6V3H16V6" />
+
+            <path d="M5 6L6 21H18L19 6" />
+
+            <path d="M10 10V17M14 10V17" />
+          </svg>
+        </section>
+
+        <h2 id="MemoryLoop_delete_heading1">Delete Subject?</h2>
+
+        <p id="MemoryLoop_delete_para1">
+          Are you sure you want to delete
+          <strong id="MemoryLoop_delete_name"> Data Structures </strong>?
+        </p>
+
+        <p id="MemoryLoop_delete_para2">This action cannot be undone.</p>
+      </div>
+
+      <div class="MemoryLoop_delete_container3">
+        <button type="button" id="MemoryLoop_delete_btn2">Cancel</button>
+
+        <button type="button" id="MemoryLoop_delete_btn3">
+          Delete Subject
+        </button>
+      </div>
+    </dialog>
+    <script src="MemoryLoop_Popups.js"></script>
+  </body>
+</html>

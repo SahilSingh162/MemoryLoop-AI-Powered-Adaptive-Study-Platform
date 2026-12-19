@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FLASH REVISION CARDS</title>
+    <link
+      rel="stylesheet"
+      href="C:\Users\sahil\OneDrive\Desktop\VScode\PROJECTS\MemoryLoop\FRONTEND_MEMORYLOOP\MemoryLoop.css"
+    />
+  </head>
+  <body>
+    <div class="MemoryLoop_flashcard_parent0" id="MemoryLoop_flashcard_parent0">
+      <div class="MemoryLoop_flashcard_container1">
+        <h1 id="MemoryLoop_flashcard_heading1">Your Memory Cards</h1>
+
+        <p id="MemoryLoop_flashcard_para1">Flip. Recall. Remember.</p>
+      </div>
+
+      <div class="MemoryLoop_flashcard_container2">
+        <section id="MemoryLoop_flashcard_section1">
+          <label for="MemoryLoop_flashcard_select1"> Select Subject </label>
+
+          <select id="MemoryLoop_flashcard_select1">
+            <option value="">Select Subject</option>
+            <option value="DS">Data Structures</option>
+            <option value="DBMS">Database Management</option>
+            <option value="OS">Operating Systems</option>
+            <option value="CN">Computer Networks</option>
+          </select>
+        </section>
+
+        <section id="MemoryLoop_flashcard_section2">
+          <label for="MemoryLoop_flashcard_select2"> Select Topic </label>
+
+          <select id="MemoryLoop_flashcard_select2">
+            <option value="">Select Topic</option>
+            <option value="Arrays">Arrays</option>
+            <option value="Linked Lists">Linked Lists</option>
+            <option value="Stacks">Stacks</option>
+            <option value="Queues">Queues</option>
+          </select>
+        </section>
+
+        <section id="MemoryLoop_flashcard_section3">
+          <label for="MemoryLoop_flashcard_input1"> Number of Cards </label>
+
+          <input
+            type="number"
+            id="MemoryLoop_flashcard_input1"
+            min="1"
+            max="50"
+            value="20"
+            placeholder="Enter number"
+          />
+        </section>
+
+        <button type="button" id="MemoryLoop_flashcard_btn1">
+          ✧ Generate Flashcards
+        </button>
+      </div>
+
+      <div class="MemoryLoop_flashcard_container3">
+        <div class="MemoryLoop_flashcard_stat purple_stat">
+          <section>
+            <p>Total Flashcards</p>
+            <h2 id="MemoryLoop_flashcard_total">20</h2>
+          </section>
+
+          <span>▤</span>
+        </div>
+
+        <div class="MemoryLoop_flashcard_stat green_stat">
+          <section>
+            <p>Remembered</p>
+            <h2 id="MemoryLoop_flashcard_remembered">08</h2>
+          </section>
+
+          <span>✓</span>
+        </div>
+
+        <div class="MemoryLoop_flashcard_stat pink_stat">
+          <section>
+            <p>Needs Revision</p>
+            <h2 id="MemoryLoop_flashcard_revision">04</h2>
+          </section>
+
+          <span>↻</span>
+        </div>
+
+        <div class="MemoryLoop_flashcard_stat blue_stat">
+          <section>
+            <p>Not Reviewed</p>
+            <h2 id="MemoryLoop_flashcard_remaining">08</h2>
+          </section>
+
+          <span>◷</span>
+        </div>
+      </div>
+
+      <div class="MemoryLoop_flashcard_container4">
+        <section id="MemoryLoop_flashcard_section4">
+          <div>
+            <h2 id="MemoryLoop_flashcard_heading2">Review Flashcards</h2>
+
+            <p id="MemoryLoop_flashcard_para2">
+              Data Structures · Linked Lists
+            </p>
+          </div>
+
+          <button type="button" id="MemoryLoop_flashcard_btn2">
+            ⤨ Shuffle Cards
+          </button>
+        </section>
+
+        <div class="MemoryLoop_flashcard_progressinfo">
+          <span id="MemoryLoop_flashcard_count"> Card 1 of 20 </span>
+
+          <span id="MemoryLoop_flashcard_percentage"> 60% Reviewed </span>
+        </div>
+
+        <div class="MemoryLoop_flashcard_progressbar">
+          <div id="MemoryLoop_flashcard_progressfill" style="width: 60%"></div>
+        </div>
+
+        <div class="MemoryLoop_flashcard_container4_1">
+          <button
+            type="button"
+            id="MemoryLoop_flashcard_btn3"
+            aria-label="Previous flashcard"
+            disabled
+          >
+            ‹
+          </button>
+
+          <div class="MemoryLoop_flashcard_stack">
+            <div class="MemoryLoop_flashcard_layer1"></div>
+
+            <div class="MemoryLoop_flashcard_layer2"></div>
+
+            <button
+              type="button"
+              class="MemoryLoop_flashcard_main"
+              id="MemoryLoop_flashcard_main"
+              aria-label="Flip flashcard"
+            >
+              <div class="MemoryLoop_flashcard_inner">
+                <div class="MemoryLoop_flashcard_front">
+                  <span class="MemoryLoop_flashcard_tag"> DEFINITION </span>
+
+                  <h3>QUESTION</h3>
+
+                  <h2 id="MemoryLoop_flashcard_question">
+                    What is a singly linked list?
+                  </h2>
+
+                  <p>↻ Click to reveal answer</p>
+                </div>
+
+                <div class="MemoryLoop_flashcard_back">
+                  <span class="MemoryLoop_flashcard_tag"> DEFINITION </span>
+
+                  <h3>ANSWER</h3>
+
+                  <h2 id="MemoryLoop_flashcard_answer">
+                    A linear data structure where each node stores data and a
+                    reference to the next node.
+                  </h2>
+
+                  <p>↻ Click to view question</p>
+                </div>
+              </div>
+            </button>
+          </div>
+
+          <button
+            type="button"
+            id="MemoryLoop_flashcard_btn4"
+            aria-label="Next flashcard"
+          >
+            ›
+          </button>
+        </div>
+
+        <div class="MemoryLoop_flashcard_container4_2">
+          <button type="button" id="MemoryLoop_flashcard_btn5">
+            ↻ Flip Card
+          </button>
+
+          <p id="MemoryLoop_flashcard_position">01 / 20</p>
+        </div>
+
+        <div class="MemoryLoop_flashcard_container4_3">
+          <button type="button" id="MemoryLoop_flashcard_btn6" disabled>
+            ↻ Need Revision
+          </button>
+
+          <button type="button" id="MemoryLoop_flashcard_btn7" disabled>
+            ✓ Remembered
+          </button>
+        </div>
+
+        <p id="MemoryLoop_flashcard_para3">
+          Reveal the answer and rate how well you remembered it.
+        </p>
+      </div>
+
+      <div class="MemoryLoop_flashcard_container5">
+        <h2 id="MemoryLoop_flashcard_heading3">Previously Generated Decks</h2>
+
+        <p id="MemoryLoop_flashcard_para4">
+          Revisit your memory cards and strengthen your understanding.
+        </p>
+
+        <div class="MemoryLoop_flashcard_container5_1">
+          <div class="MemoryLoop_flashcard_deck purple_deck">
+            <div class="MemoryLoop_flashcard_deckdesign">
+              <div class="MemoryLoop_flashcard_decklayer1"></div>
+
+              <div class="MemoryLoop_flashcard_decklayer2"></div>
+
+              <div class="MemoryLoop_flashcard_deckfront">
+                <span>20 CARDS</span>
+
+                <h2>?</h2>
+
+                <div class="MemoryLoop_flashcard_lines"></div>
+              </div>
+            </div>
+
+            <h3>Arrays</h3>
+
+            <p>Data Structures</p>
+
+            <div class="MemoryLoop_flashcard_deckinfo">
+              <span>Remembered</span>
+              <strong>75%</strong>
+            </div>
+
+            <div class="MemoryLoop_flashcard_deckprogress">
+              <div style="width: 75%"></div>
+            </div>
+
+            <button type="button" class="MemoryLoop_flashcard_reviewbtn">
+              Review Cards →
+            </button>
+          </div>
+
+          <div class="MemoryLoop_flashcard_deck blue_deck">
+            <div class="MemoryLoop_flashcard_deckdesign">
+              <div class="MemoryLoop_flashcard_decklayer1"></div>
+
+              <div class="MemoryLoop_flashcard_decklayer2"></div>
+
+              <div class="MemoryLoop_flashcard_deckfront">
+                <span>15 CARDS</span>
+
+                <h2>?</h2>
+
+                <div class="MemoryLoop_flashcard_lines"></div>
+              </div>
+            </div>
+
+            <h3>SQL Queries</h3>
+
+            <p>Database Management</p>
+
+            <div class="MemoryLoop_flashcard_deckinfo">
+              <span>Remembered</span>
+              <strong>60%</strong>
+            </div>
+
+            <div class="MemoryLoop_flashcard_deckprogress">
+              <div style="width: 60%"></div>
+            </div>
+
+            <button type="button" class="MemoryLoop_flashcard_reviewbtn">
+              Review Cards →
+            </button>
+          </div>
+
+          <div class="MemoryLoop_flashcard_deck green_deck">
+            <div class="MemoryLoop_flashcard_deckdesign">
+              <div class="MemoryLoop_flashcard_decklayer1"></div>
+
+              <div class="MemoryLoop_flashcard_decklayer2"></div>
+
+              <div class="MemoryLoop_flashcard_deckfront">
+                <span>10 CARDS</span>
+
+                <h2>?</h2>
+
+                <div class="MemoryLoop_flashcard_lines"></div>
+              </div>
+            </div>
+
+            <h3>Deadlocks</h3>
+
+            <p>Operating Systems</p>
+
+            <div class="MemoryLoop_flashcard_deckinfo">
+              <span>Remembered</span>
+              <strong>40%</strong>
+            </div>
+
+            <div class="MemoryLoop_flashcard_deckprogress">
+              <div style="width: 40%"></div>
+            </div>
+
+            <button type="button" class="MemoryLoop_flashcard_reviewbtn">
+              Review Cards →
+            </button>
+          </div>
+
+          <div class="MemoryLoop_flashcard_deck pink_deck">
+            <div class="MemoryLoop_flashcard_deckdesign">
+              <div class="MemoryLoop_flashcard_decklayer1"></div>
+
+              <div class="MemoryLoop_flashcard_decklayer2"></div>
+
+              <div class="MemoryLoop_flashcard_deckfront">
+                <span>15 CARDS</span>
+
+                <h2>?</h2>
+
+                <div class="MemoryLoop_flashcard_lines"></div>
+              </div>
+            </div>
+
+            <h3>OSI Model</h3>
+
+            <p>Computer Networks</p>
+
+            <div class="MemoryLoop_flashcard_deckinfo">
+              <span>Remembered</span>
+              <strong>80%</strong>
+            </div>
+
+            <div class="MemoryLoop_flashcard_deckprogress">
+              <div style="width: 80%"></div>
+            </div>
+
+            <button type="button" class="MemoryLoop_flashcard_reviewbtn">
+              Review Cards →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

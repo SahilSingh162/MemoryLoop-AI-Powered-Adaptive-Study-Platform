@@ -1,0 +1,45 @@
+.ml_reader_empty, .ml_reader_panel {
+  padding: 24px;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #30294f;
+  box-shadow: 0 4px 20px rgba(129, 112, 196, 0.12);
+}
+.ml_reader_empty { text-align: center; }
+.ml_reader_empty img { width: 160px; max-width: 100%; border-radius: 16px; }
+.ml_reader_grid {
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) minmax(0, 3fr);
+  gap: 20px;
+  align-items: start;
+}
+.ml_reader_panel { min-width: 0; overflow-wrap: anywhere; }
+.ml_reader_panel h2 { margin-top: 0; }
+.ml_reader_count { color: #8170c4; font-size: 15px; }
+.ml_reader_topics {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 65vh;
+  overflow: auto;
+}
+.ml_reader_topic {
+  padding: 12px;
+  border: 1px solid #e3dcef;
+  border-radius: 8px;
+  background: #faf8ff;
+  color: #30294f;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.ml_reader_topic[aria-pressed="true"] {
+  background: #8170c4;
+  color: white;
+}
+.ml_original_text { max-height: 500px; overflow: auto; }
+@media (max-width: 800px) {
+  .ml_reader_grid { grid-template-columns: 1fr; }
+  .ml_reader_topics { max-height: 250px; }
+}

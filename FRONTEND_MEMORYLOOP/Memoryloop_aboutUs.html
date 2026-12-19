@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About_MemoryLoop</title>
+    <link rel="stylesheet" href="C:\Users\sahil\OneDrive\Desktop\VScode\PROJECTS\MemoryLoop\FRONTEND_MEMORYLOOP\MemoryLoop.css">
+</head>
+<body>
+    <div class="aboutus_container">
+        <h1>About MemoryLoop</h1>
+        <h2>Why We Built This</h2>
+        <p>Studying hasn't changed much in decades. You get a syllabus, you make some notes, you cram before the exam, and you hope you remembered the right things. Meanwhile everything else in our lives has gotten smarter, more personalized, more responsive — except the way we prepare for exams.</p>
+        
+        <p>MemoryLoop exists to fix that gap.</p>
+        
+        <p>We built MemoryLoop around a simple idea: studying should adapt to you, not the other way around. Instead of a fixed calendar and a stack of flashcards you made yourself, MemoryLoop reads your actual course material, figures out what matters, and builds a plan that changes based on how you're actually performing — not how you assumed you'd perform on day one.</p>
+        <br>
+        <br>
+        <br>
+        
+        <h2>What MemoryLoop Actually Does</h2>
+        <p>At its core, MemoryLoop turns raw study material into a living study plan.</p>
+        
+        <p>Upload a syllabus, a set of notes, or a course PDF, and MemoryLoop extracts the key topics automatically — no manual outlining, no re-typing your own notes into another app. From there, it generates quizzes directly from your material: multiple-choice and short-answer questions, each with an explanation, so you're not just guessing right or wrong — you're learning why.</p>
+        
+        <p>Then the part that makes MemoryLoop different: as you take those quizzes, it tracks your performance topic by topic. Struggle with a concept, and it gets scheduled back into your reviews sooner. Nail a topic three times in a row, and it steps back, freeing up time for what actually needs it. This isn't a fixed calendar — it's a spaced-repetition engine, similar in spirit to the algorithms behind tools like Anki, but built specifically around your exam date and your real performance data.</p>
+        
+        <p>The result is a dashboard that doesn't just show you a to-do list — it shows you where you actually stand: topic-by-topic mastery, upcoming reviews, and an overall exam-readiness score that updates as you go.</p>
+        <br>
+        <br>
+        <br>
+
+
+        <h2>How It Works, End to End</h2>
+        <ul>
+            <li>You upload your syllabus, notes, or course PDF.</li>
+            <li>MemoryLoop reads it and extracts the key topics and concepts.</li>
+            <li>Quizzes get generated automatically from that material — multiple-choice and short-answer, with explanations.</li>
+            <li>You study and get quizzed, and every score gets logged per topic.</li>
+            <li>The schedule adapts — weak topics resurface sooner, strong topics fade back, and your day-by-day plan updates accordingly.</li>
+            <li>You track your readiness on a dashboard that shows exactly where your gaps are before exam day, not after.</li>
+        </ul>
+        <br>
+        <br>
+
+        <h2>The Thinking Behind the Build</h2>
+        <p>MemoryLoop isn't just a wrapper around an AI model. Under the hood, it's a real system: a Java and Spring Boot backend handles user progress and scheduling logic, PostgreSQL stores everything from uploaded material to quiz history, and a React frontend handles the upload flow, the calendar view, and the quiz-taking experience itself. Text extraction from PDFs happens natively in Java, and an LLM API is used specifically for the parts that genuinely need language understanding — pulling out topics and generating well-structured quiz questions.</p>
+        
+        <p>The spaced-repetition scheduling isn't outsourced to a library — it's implemented as real logic, inspired by proven algorithms like SM-2, built to actually reschedule based on live quiz performance rather than a static timetable. It's the kind of concrete, from-scratch algorithmic work that separates a real system from a demo</p>
+        <br>
+        <br>
+
+        <h2>Who It's For</h2>
+        <p>MemoryLoop is for anyone staring at a syllabus and a countdown to an exam, wondering where to even start. Students who want a plan instead of a pile of PDFs. Learners who'd rather spend their limited study time on what they don't know, instead of re-reading what they already do. Anyone who's ever made a study schedule on day one and abandoned it by day three because it didn't account for reality</p>
+        <br>
+        <br>
+
+        <h2>Where We're Headed</h2>
+        <p>This is just the starting point. The long-term vision for MemoryLoop is a study companion that gets smarter the more you use it — refining its sense of what you struggle with, expanding beyond quizzes into other study formats, and eventually supporting group study, shared material libraries, and richer readiness analytics as the platform grows.</p>
+
+
+        <h2>A Note From the Founder</h2>
+        <p>I built MemoryLoop because I was tired of watching smart people fail exams they shouldn't have failed — not because they didn't work hard, but because they worked hard on the wrong things.
+            <br>
+
+        I've spent years around systems — writing code, building infrastructure, figuring out how pieces fit together to solve a real problem. And every time I looked at how students actually study, it struck me as strange: we have AI that can write code, generate art, and hold a conversation, but the average student is still making a study schedule with a pen and a rough guess at what "should" take three days.
+            <br>
+
+        That guesswork is the problem. You don't know what you don't know until the exam is already in front of you.
+            <br>
+
+        MemoryLoop started as an answer to a simple question: what if your study plan actually knew how you were doing? Not a static calendar you build once and abandon by day three, but something that reads your syllabus, tests you on it, and adjusts — the same way a good tutor would if they were sitting next to you the whole time, watching what you get wrong and bringing it back before you forget it again.
+            <br>
+
+        Under the hood, this isn't just a thin AI wrapper. It's a real system — a proper backend, a real scheduling algorithm inspired by spaced repetition research, and an architecture built to actually hold up as more students and more material get thrown at it. That mattered to me. I didn't want to build a demo. I wanted to build something that works the way real software should.
+            <br>
+
+        This is still early. MemoryLoop is one person's attempt to fix a problem that's frustrated students — including me — for a long time. It won't be perfect on day one, and it'll keep changing as I learn what actually helps people study better.
+            <br>
+
+        If you're using it, thank you for trusting an early version of something I care about getting right.
+            <br>
+        — Sahil
+        <br>
+        Founder, MemoryLoop</p>
+
+
+    </div>
+</body>
+</html>

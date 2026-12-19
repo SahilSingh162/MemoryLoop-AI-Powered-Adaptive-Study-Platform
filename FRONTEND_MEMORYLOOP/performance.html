@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YOUR PERFORMANCE</title>
+    <link
+      rel="stylesheet"
+      href="C:\Users\sahil\OneDrive\Desktop\VScode\PROJECTS\MemoryLoop\FRONTEND_MEMORYLOOP\MemoryLoop.css"
+    />
+  </head>
+  <body>
+    <div
+      class="MemoryLoop_performance_parent0"
+      id="MemoryLoop_performance_parent0"
+    >
+      <div class="MemoryLoop_performance_container1">
+        <h1 id="MemoryLoop_performance_heading1">Your Learning Performance</h1>
+
+        <p id="MemoryLoop_performance_para1">
+          See how far you've come and what comes next.
+        </p>
+      </div>
+
+      <div class="MemoryLoop_performance_container2">
+        <div class="MemoryLoop_performance_card performance_purple">
+          <div class="MemoryLoop_performance_icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M2 9L12 4L22 9L12 14Z" />
+              <path d="M6 11V17Q12 22 18 17V11" />
+            </svg>
+          </div>
+
+          <section>
+            <h2 id="MemoryLoop_performance_readiness">68%</h2>
+
+            <p>Exam Readiness</p>
+          </section>
+        </div>
+
+        <div class="MemoryLoop_performance_card performance_blue">
+          <div class="MemoryLoop_performance_icon">
+            <svg viewBox="0 0 24 24">
+              <rect x="5" y="4" width="14" height="18" rx="2" />
+              <rect x="9" y="2" width="6" height="5" rx="1" />
+              <path d="M8 14L11 17L16 11" />
+            </svg>
+          </div>
+
+          <section>
+            <h2 id="MemoryLoop_performance_quizscore">74%</h2>
+
+            <p>Average Quiz Score</p>
+          </section>
+        </div>
+
+        <div class="MemoryLoop_performance_card performance_green">
+          <div class="MemoryLoop_performance_icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M5 4H19L22 9H2Z" />
+              <path d="M3 13H21M3 17H21M6 21H18" />
+            </svg>
+          </div>
+
+          <section>
+            <h2 id="MemoryLoop_performance_recall">82%</h2>
+
+            <p>Cards Remembered</p>
+          </section>
+        </div>
+
+        <div class="MemoryLoop_performance_card performance_yellow">
+          <div class="MemoryLoop_performance_icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 6V12L8 15" />
+            </svg>
+          </div>
+
+          <section>
+            <h2 id="MemoryLoop_performance_studytime">24 hrs</h2>
+
+            <p>Study Time</p>
+          </section>
+        </div>
+      </div>
+
+      <div class="MemoryLoop_performance_container3">
+        <section id="MemoryLoop_performance_section1">
+          <h2 id="MemoryLoop_performance_heading2">Learning Progress</h2>
+
+          <select id="MemoryLoop_performance_select1">
+            <option value="7">Last 7 Days</option>
+            <option value="14">Last 14 Days</option>
+            <option value="30">Last 30 Days</option>
+          </select>
+        </section>
+
+        <div
+          class="MemoryLoop_performance_graph"
+          id="MemoryLoop_performance_graph"
+        >
+          <svg
+            viewBox="0 0 1000 320"
+            role="img"
+            aria-label="Sample daily quiz scores from Monday to Sunday"
+          >
+            <defs>
+              <linearGradient
+                id="MemoryLoop_performance_gradient"
+                x1="0"
+                y1="0"
+                x2="0"
+                y2="1"
+              >
+                <stop offset="0%" stop-color="#a28bd6" stop-opacity="0.40" />
+
+                <stop offset="100%" stop-color="#a28bd6" stop-opacity="0.02" />
+              </linearGradient>
+            </defs>
+
+            <g class="MemoryLoop_performance_gridlines">
+              <line x1="70" y1="20" x2="970" y2="20" />
+              <line x1="70" y1="85" x2="970" y2="85" />
+              <line x1="70" y1="150" x2="970" y2="150" />
+              <line x1="70" y1="215" x2="970" y2="215" />
+              <line x1="70" y1="280" x2="970" y2="280" />
+            </g>
+
+            <g class="MemoryLoop_performance_axis">
+              <text x="55" y="25" text-anchor="end">100%</text>
+              <text x="55" y="90" text-anchor="end">75%</text>
+              <text x="55" y="155" text-anchor="end">50%</text>
+              <text x="55" y="220" text-anchor="end">25%</text>
+              <text x="55" y="285" text-anchor="end">0%</text>
+            </g>
+
+            <path
+              id="MemoryLoop_performance_grapharea"
+              d="M70 189
+                         C120 189 170 150 220 150
+                         S320 163 370 163
+                         S470 116 520 116
+                         S620 130 670 130
+                         S770 77 820 77
+                         S920 51 970 51
+                         L970 280
+                         L70 280 Z"
+              fill="url(#MemoryLoop_performance_gradient)"
+            />
+
+            <path
+              id="MemoryLoop_performance_graphline"
+              d="M70 189
+                         C120 189 170 150 220 150
+                         S320 163 370 163
+                         S470 116 520 116
+                         S620 130 670 130
+                         S770 77 820 77
+                         S920 51 970 51"
+            />
+
+            <g class="MemoryLoop_performance_graphpoints">
+              <circle cx="70" cy="189" r="6">
+                <title>Monday: 35%</title>
+              </circle>
+
+              <circle cx="220" cy="150" r="6">
+                <title>Tuesday: 50%</title>
+              </circle>
+
+              <circle cx="370" cy="163" r="6">
+                <title>Wednesday: 45%</title>
+              </circle>
+
+              <circle cx="520" cy="116" r="6">
+                <title>Thursday: 63%</title>
+              </circle>
+
+              <circle cx="670" cy="130" r="6">
+                <title>Friday: 58%</title>
+              </circle>
+
+              <circle cx="820" cy="77" r="6">
+                <title>Saturday: 78%</title>
+              </circle>
+
+              <circle cx="970" cy="51" r="6">
+                <title>Sunday: 88%</title>
+              </circle>
+            </g>
+
+            <g class="MemoryLoop_performance_axis" text-anchor="middle">
+              <text x="70" y="310">Mon</text>
+              <text x="220" y="310">Tue</text>
+              <text x="370" y="310">Wed</text>
+              <text x="520" y="310">Thu</text>
+              <text x="670" y="310">Fri</text>
+              <text x="820" y="310">Sat</text>
+              <text x="970" y="310">Sun</text>
+            </g>
+          </svg>
+        </div>
+
+        <p id="MemoryLoop_performance_para2">Daily average quiz scores</p>
+      </div>
+
+      <div class="MemoryLoop_performance_container4">
+        <div class="MemoryLoop_performance_card performance_yellow">
+          <div class="MemoryLoop_performance_icon">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 2C13 8 21 10 21 16
+                             A9 9 0 0 1 3 16
+                             C3 12 7 10 7 6
+                             C8 9 11 10 11 10
+                             C13 7 12 2 12 2Z"
+              />
+            </svg>
+          </div>
+
+          <section>
+            <h2 id="MemoryLoop_performance_currentstreak">7 Days</h2>
+
+            <p>Current Streak</p>
+          </section>
+        </div>
+
+        <div class="MemoryLoop_performance_card performance_purple">
+          <div class="MemoryLoop_performance_icon">
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="5" width="18" height="16" rx="2" />
+              <path d="M7 2V8M17 2V8M3 10H21" />
+              <path d="M8 15L11 18L16 13" />
+            </svg>
+          </div>
+
+          <section>
+            <h2 id="MemoryLoop_performance_activedays">24 Days</h2>
+
+            <p>Active Study Days</p>
+          </section>
+        </div>
+
+        <div class="MemoryLoop_performance_card performance_green">
+          <div class="MemoryLoop_performance_icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M7 3H17V10A5 5 0 0 1 7 10Z" />
+              <path d="M7 5H3V8A5 5 0 0 0 7 13" />
+              <path d="M17 5H21V8A5 5 0 0 1 17 13" />
+              <path d="M12 15V20M7 21H17" />
+            </svg>
+          </div>
+
+          <section>
+            <h2 id="MemoryLoop_performance_longeststreak">12 Days</h2>
+
+            <p>Longest Streak</p>
+          </section>
+        </div>
+      </div>
+
+      <div class="MemoryLoop_performance_container5">
+        <div class="MemoryLoop_performance_container5_1">
+          <h2 id="MemoryLoop_performance_heading3">Subject Readiness</h2>
+
+          <div id="MemoryLoop_performance_subjects">
+            <div class="MemoryLoop_performance_subject">
+              <p>Data Structures</p>
+
+              <div class="MemoryLoop_performance_progressbar">
+                <div
+                  class="MemoryLoop_performance_progressfill"
+                  style="width: 88%"
+                ></div>
+              </div>
+
+              <span>88%</span>
+            </div>
+
+            <div class="MemoryLoop_performance_subject">
+              <p>Database Management</p>
+
+              <div class="MemoryLoop_performance_progressbar">
+                <div
+                  class="MemoryLoop_performance_progressfill"
+                  style="width: 76%"
+                ></div>
+              </div>
+
+              <span>76%</span>
+            </div>
+
+            <div class="MemoryLoop_performance_subject">
+              <p>Operating Systems</p>
+
+              <div class="MemoryLoop_performance_progressbar">
+                <div
+                  class="MemoryLoop_performance_progressfill"
+                  style="width: 71%"
+                ></div>
+              </div>
+
+              <span>71%</span>
+            </div>
+
+            <div class="MemoryLoop_performance_subject">
+              <p>Computer Networks</p>
+
+              <div class="MemoryLoop_performance_progressbar">
+                <div
+                  class="MemoryLoop_performance_progressfill"
+                  style="width: 64%"
+                ></div>
+              </div>
+
+              <span>64%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="MemoryLoop_performance_container5_2">
+          <h2 id="MemoryLoop_performance_heading4">Topics Needing Attention</h2>
+
+          <div id="MemoryLoop_performance_weaktopics">
+            <div class="MemoryLoop_performance_topic">
+              <span class="MemoryLoop_performance_warning">!</span>
+
+              <section>
+                <h3>Cache Memory</h3>
+
+                <p>Computer Architecture</p>
+              </section>
+
+              <span class="MemoryLoop_performance_topicscore"> 42% </span>
+
+              <button type="button" class="MemoryLoop_performance_revisebtn">
+                ↻ Revise
+              </button>
+            </div>
+
+            <div class="MemoryLoop_performance_topic">
+              <span class="MemoryLoop_performance_warning">!</span>
+
+              <section>
+                <h3>Transaction Management</h3>
+
+                <p>Database Management</p>
+              </section>
+
+              <span class="MemoryLoop_performance_topicscore"> 49% </span>
+
+              <button type="button" class="MemoryLoop_performance_revisebtn">
+                ↻ Revise
+              </button>
+            </div>
+
+            <div class="MemoryLoop_performance_topic">
+              <span class="MemoryLoop_performance_warning">!</span>
+
+              <section>
+                <h3>Process Synchronization</h3>
+
+                <p>Operating Systems</p>
+              </section>
+
+              <span class="MemoryLoop_performance_topicscore"> 53% </span>
+
+              <button type="button" class="MemoryLoop_performance_revisebtn">
+                ↻ Revise
+              </button>
+            </div>
+
+            <div class="MemoryLoop_performance_topic">
+              <span class="MemoryLoop_performance_warning">!</span>
+
+              <section>
+                <h3>Network Layer Protocols</h3>
+
+                <p>Computer Networks</p>
+              </section>
+
+              <span class="MemoryLoop_performance_topicscore"> 58% </span>
+
+              <button type="button" class="MemoryLoop_performance_revisebtn">
+                ↻ Revise
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

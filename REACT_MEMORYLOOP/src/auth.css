@@ -1,0 +1,48 @@
+.MemoryLoop_auth_feedback {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.MemoryLoop_auth_feedback.error {
+  background: #fbe7e7;
+  color: #8d303b;
+}
+
+.MemoryLoop_auth_feedback.success {
+  background: #e8f2e4;
+  color: #386446;
+}
+
+.MemoryLoop_auth_btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.MemoryLoop_auth_preview {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 32px;
+  font-family: "DM Sans", sans-serif;
+  color: #30294f;
+  background: #f5f4fc;
+}
+
+.MemoryLoop_auth_preview_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.MemoryLoop_auth_preview_header button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font: inherit;
+  background: #8170c4;
+  color: white;
+  cursor: pointer;
+}

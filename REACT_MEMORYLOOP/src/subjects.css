@@ -1,0 +1,82 @@
+/* Small additions to the original MemoryLoop.css. */
+.ml_subject_actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.ml_book_button {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+.ml_book_actions {
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.ml_book_actions a, .ml_book_actions button, .ml_secondary {
+  display: inline-block;
+  color: #443768;
+  background: #fff;
+  border: 1px solid #d8cdeb;
+  border-radius: 8px;
+  padding: 7px 11px;
+  font: inherit;
+  font-size: 13px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.ml_primary {
+  background: #8170c4;
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+.ml_error, .ml_success {
+  padding: 10px 14px;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.ml_error { color: #8d303b; background: #fbe7e7; }
+.ml_success { color: #386446; background: #e8f2e4; }
+.MemoryLoop_subject_parent0 button:disabled,
+.MemoryLoop_addsubject_parent0 button:disabled,
+#MemoryLoop_editsubject_popup button:disabled,
+#MemoryLoop_delete_popup button:disabled,
+.MemoryLoop_material_parent0 button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.ml_material_preview {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 900px;
+  padding: 24px;
+  border-radius: 16px;
+  background: #fff;
+  color: #30294f;
+}
+.ml_material_preview select {
+  padding: 12px;
+  border: 1px solid #d8cdeb;
+  border-radius: 8px;
+  font: inherit;
+}
+.ml_study_text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+#MemoryLoop_addsubject_filelist p { overflow-wrap: anywhere; }
+#MemoryLoop_addsubject_bookname, #MemoryLoop_editsubject_bookname { overflow-wrap: anywhere; max-width: 90%; }
+
+.ml_detail { display: flex; align-items: center; gap: 10px; margin: 10px 0; flex-wrap: wrap; }
+.ml_detail textarea { font: inherit; flex: 1; border-radius: 8px; border: 1px solid #d8cdeb; padding: 8px; }
+.ml_detail input[type=color] { cursor: pointer; width: 48px; height: 34px; }
+#MemoryLoop_editsubject_popup { max-height: 90vh; overflow-y: auto; }
+.ml_study_text { white-space: pre-wrap; overflow-wrap: anywhere; }

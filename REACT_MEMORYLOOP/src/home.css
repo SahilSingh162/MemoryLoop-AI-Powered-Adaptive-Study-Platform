@@ -1,0 +1,64 @@
+/* Reuse the original MemoryLoop homepage styling. */
+.ml_home {
+  font-family: "DM Sans", sans-serif;
+}
+.ml_home .MemoryLoop_home_container1 {
+  flex: 0 0 240px;
+  box-sizing: border-box;
+}
+.ml_home .MemoryLoop_home_container2 {
+  flex: 1;
+  min-width: 0;
+}
+.ml_home_link {
+  display: block;
+  padding: 10px 4px;
+  color: #30294f;
+  text-decoration: none;
+}
+.ml_home_link:hover,
+.ml_home_active {
+  color: #8170c4;
+}
+.ml_home_card {
+  text-decoration: none;
+  text-align: center;
+}
+.ml_home .ml_home_card {
+  cursor: pointer;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.ml_home .ml_home_card:hover,
+.ml_home .ml_home_card:focus-visible {
+  transform: translateY(-5px);
+  border-color: #b5a9dd;
+  box-shadow: 0 8px 24px rgba(129, 112, 196, .15);
+}
+@media (max-width: 1100px) {
+  .ml_home .MemoryLoop_home_container3_1 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .ml_home {
+    flex-direction: column;
+  }
+  .ml_home .MemoryLoop_home_container1 {
+    flex: auto;
+    width: auto;
+  }
+  .ml_home #MemoryLoop_home_img0 {
+    width: 100px;
+  }
+  .ml_home .MemoryLoop_home_container2_0 {
+    height: auto;
+    min-height: 240px;
+    margin-left: 0;
+  }
+  .ml_home .MemoryLoop_home_container3 {
+    margin-left: 0;
+  }
+  .ml_home .MemoryLoop_home_container3_1 {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Quiz</title>
+    <link
+      rel="stylesheet"
+      href="C:\Users\sahil\OneDrive\Desktop\VScode\PROJECTS\MemoryLoop\FRONTEND_MEMORYLOOP\MemoryLoop.css"
+    />
+  </head>
+  <body>
+    <div class="MemoryLoop_quiz_parent0" id="MemoryLoop_quiz_parent0">
+      <div class="MemoryLoop_quiz_container1">
+        <section id="MemoryLoop_quiz_section1">
+          <h1 id="MemoryLoop_quiz_heading1">AI Practice Quizzes</h1>
+
+          <p id="MemoryLoop_quiz_para1">Think. Practise. Remember.</p>
+        </section>
+      </div>
+
+      <div class="MemoryLoop_quiz_container2">
+        <div class="MemoryLoop_quiz_container2_1">
+          <h2 id="MemoryLoop_quiz_heading2">Create a Quiz</h2>
+
+          <section id="MemoryLoop_quiz_section2">
+            <label for="MemoryLoop_quiz_select1"> Select Subject </label>
+
+            <select id="MemoryLoop_quiz_select1">
+              <option value="">Select Subject</option>
+              <option value="DS">Data Structures</option>
+              <option value="DBMS">Database Management</option>
+              <option value="OS">Operating Systems</option>
+              <option value="CN">Computer Networks</option>
+            </select>
+          </section>
+
+          <section id="MemoryLoop_quiz_section3">
+            <label for="MemoryLoop_quiz_select2"> Select Topic </label>
+
+            <select id="MemoryLoop_quiz_select2">
+              <option value="">Select Topic</option>
+              <option value="Arrays">Arrays</option>
+              <option value="Linked Lists">Linked Lists</option>
+              <option value="Stacks">Stacks</option>
+              <option value="Queues">Queues</option>
+            </select>
+          </section>
+
+          <section id="MemoryLoop_quiz_section4">
+            <h3>Difficulty Level</h3>
+
+            <div class="MemoryLoop_quiz_difficulty">
+              <input
+                type="radio"
+                name="difficulty"
+                id="MemoryLoop_quiz_easy"
+                value="easy"
+              />
+
+              <label for="MemoryLoop_quiz_easy"> Easy </label>
+
+              <input
+                type="radio"
+                name="difficulty"
+                id="MemoryLoop_quiz_medium"
+                value="medium"
+                checked
+              />
+
+              <label for="MemoryLoop_quiz_medium"> Medium </label>
+
+              <input
+                type="radio"
+                name="difficulty"
+                id="MemoryLoop_quiz_hard"
+                value="hard"
+              />
+
+              <label for="MemoryLoop_quiz_hard"> Hard </label>
+            </div>
+          </section>
+
+          <section id="MemoryLoop_quiz_section5">
+            <label for="MemoryLoop_quiz_input1"> Number of Questions </label>
+
+            <input
+              type="number"
+              id="MemoryLoop_quiz_input1"
+              min="1"
+              max="50"
+              value="10"
+              placeholder="Enter number of questions"
+            />
+          </section>
+
+          <section id="MemoryLoop_quiz_section6">
+            <h3>Question Type</h3>
+
+            <div class="MemoryLoop_quiz_type">
+              <label for="MemoryLoop_quiz_type1">
+                <input
+                  type="radio"
+                  name="question_type"
+                  id="MemoryLoop_quiz_type1"
+                  value="mcq"
+                  checked
+                />
+
+                Multiple Choice
+              </label>
+
+              <label for="MemoryLoop_quiz_type2">
+                <input
+                  type="radio"
+                  name="question_type"
+                  id="MemoryLoop_quiz_type2"
+                  value="short_answer"
+                />
+
+                Short Answer
+              </label>
+
+              <label for="MemoryLoop_quiz_type3">
+                <input
+                  type="radio"
+                  name="question_type"
+                  id="MemoryLoop_quiz_type3"
+                  value="mixed"
+                />
+
+                Mixed Questions
+              </label>
+            </div>
+          </section>
+
+          <button type="button" id="MemoryLoop_quiz_btn1">
+            ✧ Generate Quiz
+          </button>
+        </div>
+
+        <div class="MemoryLoop_quiz_container2_2">
+          <section id="MemoryLoop_quiz_section7">
+            <h2 id="MemoryLoop_quiz_heading3">Practice Quiz</h2>
+
+            <p id="MemoryLoop_quiz_para2">Data Structures · Linked Lists</p>
+          </section>
+
+          <section id="MemoryLoop_quiz_section8">
+            <div class="MemoryLoop_quiz_progressinfo">
+              <span id="MemoryLoop_quiz_questioncount"> Question 1 of 10 </span>
+
+              <span id="MemoryLoop_quiz_percentage"> 10% </span>
+            </div>
+
+            <div class="MemoryLoop_quiz_progressbar">
+              <div id="MemoryLoop_quiz_progressfill" style="width: 10%"></div>
+            </div>
+          </section>
+
+          <div class="MemoryLoop_quiz_container3">
+            <section id="MemoryLoop_quiz_section9">
+              <span id="MemoryLoop_quiz_questionnumber"> QUESTION 01 </span>
+
+              <span id="MemoryLoop_quiz_questiontype"> Multiple Choice </span>
+            </section>
+
+            <h2 id="MemoryLoop_quiz_question">
+              Which pointer identifies the first node of a linked list?
+            </h2>
+          </div>
+
+          <div id="MemoryLoop_quiz_mcq">
+            <label class="MemoryLoop_quiz_option">
+              <input
+                type="radio"
+                name="quiz_answer"
+                id="MemoryLoop_quiz_option1"
+                value="A"
+              />
+
+              <span class="MemoryLoop_quiz_optionletter"> A </span>
+
+              <span id="MemoryLoop_quiz_answer1"> Tail </span>
+            </label>
+
+            <label class="MemoryLoop_quiz_option">
+              <input
+                type="radio"
+                name="quiz_answer"
+                id="MemoryLoop_quiz_option2"
+                value="B"
+              />
+
+              <span class="MemoryLoop_quiz_optionletter"> B </span>
+
+              <span id="MemoryLoop_quiz_answer2"> Previous </span>
+            </label>
+
+            <label class="MemoryLoop_quiz_option">
+              <input
+                type="radio"
+                name="quiz_answer"
+                id="MemoryLoop_quiz_option3"
+                value="C"
+              />
+
+              <span class="MemoryLoop_quiz_optionletter"> C </span>
+
+              <span id="MemoryLoop_quiz_answer3"> Head </span>
+            </label>
+
+            <label class="MemoryLoop_quiz_option">
+              <input
+                type="radio"
+                name="quiz_answer"
+                id="MemoryLoop_quiz_option4"
+                value="D"
+              />
+
+              <span class="MemoryLoop_quiz_optionletter"> D </span>
+
+              <span id="MemoryLoop_quiz_answer4"> Next </span>
+            </label>
+          </div>
+
+          <div id="MemoryLoop_quiz_short" hidden>
+            <label for="MemoryLoop_quiz_textarea1"> Your Answer </label>
+
+            <textarea
+              id="MemoryLoop_quiz_textarea1"
+              placeholder="Write your answer here..."
+              rows="7"
+            ></textarea>
+
+            <p id="MemoryLoop_quiz_wordcount">0 Words</p>
+          </div>
+
+          <section id="MemoryLoop_quiz_section10">
+            <button type="button" id="MemoryLoop_quiz_btn2" disabled>
+              ‹ Previous
+            </button>
+
+            <button type="button" id="MemoryLoop_quiz_btn3">
+              Next Question →
+            </button>
+
+            <button type="button" id="MemoryLoop_quiz_btn4" hidden>
+              Submit Quiz
+            </button>
+          </section>
+
+          <div class="MemoryLoop_quiz_container4">
+            <h3 id="MemoryLoop_quiz_heading4">Question Navigator</h3>
+
+            <div id="MemoryLoop_quiz_navigator">
+              <button class="MemoryLoop_quiz_navbtn active_question">1</button>
+              <button class="MemoryLoop_quiz_navbtn">2</button>
+              <button class="MemoryLoop_quiz_navbtn">3</button>
+              <button class="MemoryLoop_quiz_navbtn">4</button>
+              <button class="MemoryLoop_quiz_navbtn">5</button>
+              <button class="MemoryLoop_quiz_navbtn">6</button>
+              <button class="MemoryLoop_quiz_navbtn">7</button>
+              <button class="MemoryLoop_quiz_navbtn">8</button>
+              <button class="MemoryLoop_quiz_navbtn">9</button>
+              <button class="MemoryLoop_quiz_navbtn">10</button>
+            </div>
+
+            <p id="MemoryLoop_quiz_answered">0 of 10 questions answered</p>
+
+            <div class="MemoryLoop_quiz_status">
+              <span>
+                <i class="MemoryLoop_quiz_status1"></i>
+                Current
+              </span>
+
+              <span>
+                <i class="MemoryLoop_quiz_status2"></i>
+                Answered
+              </span>
+
+              <span>
+                <i class="MemoryLoop_quiz_status3"></i>
+                Unanswered
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="MemoryLoop_quiz_container5">
+        <h2 id="MemoryLoop_quiz_heading5">Previously Generated Quizzes</h2>
+
+        <p id="MemoryLoop_quiz_para3">
+          Revisit your previous quizzes and strengthen your understanding.
+        </p>
+
+        <div class="MemoryLoop_quiz_container5_1">
+          <div class="MemoryLoop_quiz_card">
+            <section class="MemoryLoop_quiz_cardtop">
+              <img src="ML_img/img10.png" alt="AI Quiz" />
+
+              <span>Medium</span>
+            </section>
+
+            <h3>Linked Lists</h3>
+
+            <p>Data Structures</p>
+
+            <section class="MemoryLoop_quiz_cardinfo">
+              <span>10 Questions</span>
+
+              <span>MCQ</span>
+            </section>
+
+            <div class="MemoryLoop_quiz_score">
+              <span>Latest Score</span>
+
+              <h2>80%</h2>
+            </div>
+
+            <div class="MemoryLoop_quiz_scorebar">
+              <div style="width: 80%"></div>
+            </div>
+
+            <button class="MemoryLoop_quiz_retakebtn">Retake Quiz →</button>
+          </div>
+
+          <div class="MemoryLoop_quiz_card">
+            <section class="MemoryLoop_quiz_cardtop">
+              <img src="ML_img/img10.png" alt="AI Quiz" />
+
+              <span>Easy</span>
+            </section>
+
+            <h3>SQL Queries</h3>
+
+            <p>Database Management</p>
+
+            <section class="MemoryLoop_quiz_cardinfo">
+              <span>15 Questions</span>
+
+              <span>Mixed</span>
+            </section>
+
+            <div class="MemoryLoop_quiz_score">
+              <span>Latest Score</span>
+
+              <h2>60%</h2>
+            </div>
+
+            <div class="MemoryLoop_quiz_scorebar">
+              <div style="width: 60%"></div>
+            </div>
+
+            <button class="MemoryLoop_quiz_retakebtn">Retake Quiz →</button>
+          </div>
+
+          <div class="MemoryLoop_quiz_card">
+            <section class="MemoryLoop_quiz_cardtop">
+              <img src="ML_img/img10.png" alt="AI Quiz" />
+
+              <span>Hard</span>
+            </section>
+
+            <h3>Deadlocks</h3>
+
+            <p>Operating Systems</p>
+
+            <section class="MemoryLoop_quiz_cardinfo">
+              <span>10 Questions</span>
+
+              <span>Short Answer</span>
+            </section>
+
+            <div class="MemoryLoop_quiz_score">
+              <span>Latest Score</span>
+
+              <h2>40%</h2>
+            </div>
+
+            <div class="MemoryLoop_quiz_scorebar">
+              <div style="width: 40%"></div>
+            </div>
+
+            <button class="MemoryLoop_quiz_retakebtn">Retake Quiz →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

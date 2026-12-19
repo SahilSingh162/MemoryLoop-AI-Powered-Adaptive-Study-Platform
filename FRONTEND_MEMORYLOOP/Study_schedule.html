@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STUDY SCHEDULE</title>
+    <link
+      rel="stylesheet"
+      href="C:\Users\sahil\OneDrive\Desktop\VScode\PROJECTS\MemoryLoop\FRONTEND_MEMORYLOOP\MemoryLoop.css"
+    />
+  </head>
+  <body>
+    <div class="MemoryLoop_schedule_parent0" id="MemoryLoop_schedule_parent0">
+      <div class="MemoryLoop_schedule_container1">
+        <section id="MemoryLoop_schedule_section1">
+          <h1 id="MemoryLoop_schedule_heading1">Your Study Schedule</h1>
+
+          <p id="MemoryLoop_schedule_para1">
+            A little learning, every single day.
+          </p>
+        </section>
+
+        <button
+          id="MemoryLoop_schedule_btn1"
+          type="button"
+          data-popup="MemoryLoop_studysettings_popup"
+        >
+          ⚙ Study Settings
+        </button>
+      </div>
+
+      <div class="MemoryLoop_schedule_container2">
+        <div class="MemoryLoop_schedule_card">
+          <span class="MemoryLoop_schedule_icon purple_icon">◷</span>
+
+          <section>
+            <p>Daily study limit</p>
+            <h2>3 hrs</h2>
+          </section>
+        </div>
+
+        <div class="MemoryLoop_schedule_card">
+          <span class="MemoryLoop_schedule_icon blue_icon">▦</span>
+
+          <section>
+            <p>Scheduled today</p>
+            <h2>2.5 hrs</h2>
+          </section>
+        </div>
+
+        <div class="MemoryLoop_schedule_card">
+          <span class="MemoryLoop_schedule_icon green_icon">✓</span>
+
+          <section>
+            <p>Tasks completed</p>
+            <h2>1 / 4</h2>
+          </section>
+        </div>
+      </div>
+
+      <div class="MemoryLoop_schedule_container3">
+        <div class="MemoryLoop_schedule_container3_1">
+          <div class="MemoryLoop_schedule_calendar">
+            <section id="MemoryLoop_schedule_section2">
+              <h2 id="MemoryLoop_schedule_heading2">December 2026</h2>
+
+              <div class="MemoryLoop_schedule_calendarbtn">
+                <button
+                  id="MemoryLoop_schedule_btn2"
+                  aria-label="Previous week"
+                >
+                  ‹
+                </button>
+
+                <button id="MemoryLoop_schedule_btn3" aria-label="Next week">
+                  ›
+                </button>
+              </div>
+            </section>
+
+            <div class="MemoryLoop_schedule_days">
+              <button class="MemoryLoop_schedule_day">
+                <span>Mon</span>
+                <strong>14</strong>
+                <i></i>
+              </button>
+
+              <button class="MemoryLoop_schedule_day active_day">
+                <span>Tue</span>
+                <strong>15</strong>
+                <i></i>
+              </button>
+
+              <button class="MemoryLoop_schedule_day">
+                <span>Wed</span>
+                <strong>16</strong>
+                <i></i>
+              </button>
+
+              <button class="MemoryLoop_schedule_day">
+                <span>Thu</span>
+                <strong>17</strong>
+                <i></i>
+              </button>
+
+              <button class="MemoryLoop_schedule_day">
+                <span>Fri</span>
+                <strong>18</strong>
+                <i></i>
+              </button>
+
+              <button class="MemoryLoop_schedule_day">
+                <span>Sat</span>
+                <strong>19</strong>
+                <i></i>
+              </button>
+
+              <button class="MemoryLoop_schedule_day">
+                <span>Sun</span>
+                <strong>20</strong>
+                <i></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="MemoryLoop_schedule_plan">
+            <section id="MemoryLoop_schedule_section3">
+              <h2 id="MemoryLoop_schedule_heading3">Today's Learning Plan</h2>
+
+              <span id="MemoryLoop_schedule_date1"> Tuesday, 15 December </span>
+            </section>
+
+            <div class="MemoryLoop_schedule_timeline">
+              <div class="MemoryLoop_schedule_task purple_task completed_task">
+                <div class="MemoryLoop_schedule_dot">✓</div>
+
+                <section class="MemoryLoop_schedule_taskinfo">
+                  <h3>Data Structures</h3>
+                  <p>Arrays and Linked Lists</p>
+                </section>
+
+                <span class="MemoryLoop_schedule_type"> First Study </span>
+
+                <span class="MemoryLoop_schedule_time"> ◷ 45 min </span>
+
+                <button class="MemoryLoop_schedule_completedbtn" disabled>
+                  ✓ Completed
+                </button>
+              </div>
+
+              <div class="MemoryLoop_schedule_task blue_task">
+                <div class="MemoryLoop_schedule_dot"></div>
+
+                <section class="MemoryLoop_schedule_taskinfo">
+                  <h3>Operating Systems</h3>
+                  <p>Process Scheduling</p>
+                </section>
+
+                <span class="MemoryLoop_schedule_type"> Revision </span>
+
+                <span class="MemoryLoop_schedule_time"> ◷ 30 min </span>
+
+                <button class="MemoryLoop_schedule_startbtn">
+                  Start Session →
+                </button>
+                <button
+                  type="button"
+                  class="MemoryLoop_schedule_startbtn"
+                  data-popup="MemoryLoop_completesession_popup"
+                  data-subject="Operating Systems"
+                  data-topic="Process Scheduling"
+                  data-type="Revision"
+                  data-duration="30"
+                >
+                  Complete Session
+                </button>
+              </div>
+
+              <div class="MemoryLoop_schedule_task green_task">
+                <div class="MemoryLoop_schedule_dot"></div>
+
+                <section class="MemoryLoop_schedule_taskinfo">
+                  <h3>Database Management</h3>
+                  <p>SQL Queries</p>
+                </section>
+
+                <span class="MemoryLoop_schedule_type"> Practice Quiz </span>
+
+                <span class="MemoryLoop_schedule_time"> ◷ 30 min </span>
+
+                <button class="MemoryLoop_schedule_startbtn">
+                  Start Session →
+                </button>
+                <button
+                  type="button"
+                  class="MemoryLoop_schedule_startbtn"
+                  data-popup="MemoryLoop_completesession_popup"
+                  data-subject="Database Management"
+                  data-topic="SQL Queries"
+                  data-type="Practice Quiz"
+                  data-duration="30"
+                >
+                  Complete Session
+                </button>
+              </div>
+
+              <div class="MemoryLoop_schedule_task pink_task">
+                <div class="MemoryLoop_schedule_dot"></div>
+
+                <section class="MemoryLoop_schedule_taskinfo">
+                  <h3>Computer Networks</h3>
+                  <p>OSI Model</p>
+                </section>
+
+                <span class="MemoryLoop_schedule_type"> Revision </span>
+
+                <span class="MemoryLoop_schedule_time"> ◷ 45 min </span>
+
+                <button class="MemoryLoop_schedule_startbtn">
+                  Start Session →
+                </button>
+                <button
+                  type="button"
+                  class="MemoryLoop_schedule_startbtn"
+                  data-popup="MemoryLoop_completesession_popup"
+                  data-subject="Computer Networks"
+                  data-topic="OSI Model"
+                  data-type="Revision"
+                  data-duration="45"
+                >
+                  Complete Session
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="MemoryLoop_schedule_container3_2">
+          <div class="MemoryLoop_schedule_exams">
+            <h2 id="MemoryLoop_schedule_heading4">Upcoming Examinations</h2>
+
+            <div class="MemoryLoop_schedule_exam purple_task">
+              <section>
+                <h3>Data Structures</h3>
+                <p>12 January</p>
+              </section>
+
+              <div class="MemoryLoop_schedule_examdays">
+                <strong>28</strong>
+                <span>Days</span>
+              </div>
+            </div>
+
+            <div class="MemoryLoop_schedule_exam blue_task">
+              <section>
+                <h3>DBMS</h3>
+                <p>18 January</p>
+              </section>
+
+              <div class="MemoryLoop_schedule_examdays">
+                <strong>34</strong>
+                <span>Days</span>
+              </div>
+            </div>
+
+            <div class="MemoryLoop_schedule_exam green_task">
+              <section>
+                <h3>Operating Systems</h3>
+                <p>22 January</p>
+              </section>
+
+              <div class="MemoryLoop_schedule_examdays">
+                <strong>38</strong>
+                <span>Days</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="MemoryLoop_schedule_progress">
+            <h2 id="MemoryLoop_schedule_heading5">Today's Progress</h2>
+
+            <div class="MemoryLoop_schedule_container4">
+              <div class="MemoryLoop_schedule_circle">
+                <div class="MemoryLoop_schedule_circleinner">
+                  <h2>25%</h2>
+                  <p>Completed</p>
+                </div>
+              </div>
+
+              <div class="MemoryLoop_schedule_progressinfo">
+                <p>✓ <strong>1</strong> Completed</p>
+
+                <p>◷ <strong>3</strong> Pending</p>
+
+                <p>▦ <strong>2.5 hrs</strong> Scheduled</p>
+
+                <p>◷ <strong>1 hr 45 min</strong> Remaining</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <dialog
+      id="MemoryLoop_studysettings_popup"
+      aria-labelledby="MemoryLoop_studysettings_heading1"
+    >
+      <form id="MemoryLoop_studysettings_form">
+        <div class="MemoryLoop_studysettings_container1">
+          <section>
+            <h2 id="MemoryLoop_studysettings_heading1">Study Settings</h2>
+
+            <p>Personalise your study schedule.</p>
+          </section>
+
+          <button
+            type="button"
+            id="MemoryLoop_studysettings_btn1"
+            aria-label="Close"
+          >
+            ×
+          </button>
+        </div>
+
+        <div class="MemoryLoop_studysettings_container2">
+          <p>Default Daily Study Time</p>
+
+          <section id="MemoryLoop_studysettings_section1">
+            <div>
+              <input
+                type="number"
+                id="MemoryLoop_studysettings_input1"
+                name="hours"
+                min="0"
+                max="24"
+                value="3"
+                required
+              />
+
+              <label for="MemoryLoop_studysettings_input1"> Hours </label>
+            </div>
+
+            <div>
+              <input
+                type="number"
+                id="MemoryLoop_studysettings_input2"
+                name="minutes"
+                min="0"
+                max="59"
+                value="0"
+                required
+              />
+
+              <label for="MemoryLoop_studysettings_input2"> Minutes </label>
+            </div>
+          </section>
+
+          <p>Preferred Study Days</p>
+
+          <section id="MemoryLoop_studysettings_section2">
+            <label>
+              <input type="checkbox" name="study_days" value="Monday" checked />
+              <span>Mon</span>
+            </label>
+
+            <label>
+              <input
+                type="checkbox"
+                name="study_days"
+                value="Tuesday"
+                checked
+              />
+              <span>Tue</span>
+            </label>
+
+            <label>
+              <input
+                type="checkbox"
+                name="study_days"
+                value="Wednesday"
+                checked
+              />
+              <span>Wed</span>
+            </label>
+
+            <label>
+              <input
+                type="checkbox"
+                name="study_days"
+                value="Thursday"
+                checked
+              />
+              <span>Thu</span>
+            </label>
+
+            <label>
+              <input type="checkbox" name="study_days" value="Friday" checked />
+              <span>Fri</span>
+            </label>
+
+            <label>
+              <input
+                type="checkbox"
+                name="study_days"
+                value="Saturday"
+                checked
+              />
+              <span>Sat</span>
+            </label>
+
+            <label>
+              <input type="checkbox" name="study_days" value="Sunday" />
+              <span>Sun</span>
+            </label>
+          </section>
+
+          <p>Preferred Session Duration</p>
+
+          <section id="MemoryLoop_studysettings_section3">
+            <label>
+              <input type="radio" name="session_duration" value="25" />
+              <span>25 min</span>
+            </label>
+
+            <label>
+              <input type="radio" name="session_duration" value="45" checked />
+              <span>45 min</span>
+            </label>
+
+            <label>
+              <input type="radio" name="session_duration" value="60" />
+              <span>60 min</span>
+            </label>
+          </section>
+
+          <section id="MemoryLoop_studysettings_section4">
+            <label for="MemoryLoop_studysettings_select1">
+              Break Between Sessions
+            </label>
+
+            <select id="MemoryLoop_studysettings_select1" name="break_duration">
+              <option value="0">No Break</option>
+
+              <option value="5">5 Minutes</option>
+
+              <option value="10" selected>10 Minutes</option>
+
+              <option value="15">15 Minutes</option>
+
+              <option value="20">20 Minutes</option>
+            </select>
+          </section>
+
+          <section id="MemoryLoop_studysettings_section5">
+            <p>
+              ⓘ Your daily schedule will respect your available study time and
+              upcoming examination dates.
+            </p>
+          </section>
+        </div>
+
+        <div class="MemoryLoop_studysettings_container3">
+          <button type="button" id="MemoryLoop_studysettings_btn2">
+            Cancel
+          </button>
+
+          <button type="button" id="MemoryLoop_studysettings_btn3">
+            Save Settings
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog
+      id="MemoryLoop_completesession_popup"
+      aria-labelledby="MemoryLoop_completesession_heading1"
+    >
+      <form id="MemoryLoop_completesession_form">
+        <div class="MemoryLoop_completesession_container1">
+          <section>
+            <h2 id="MemoryLoop_completesession_heading1">
+              Complete Study Session
+            </h2>
+
+            <p>Record your learning experience.</p>
+          </section>
+
+          <button
+            type="button"
+            id="MemoryLoop_completesession_btn1"
+            aria-label="Close"
+          >
+            ×
+          </button>
+        </div>
+
+        <div class="MemoryLoop_completesession_container2">
+          <p>YOUR STUDY SESSION</p>
+
+          <h3 id="MemoryLoop_completesession_topic">Linked Lists</h3>
+
+          <p id="MemoryLoop_completesession_subject">
+            Data Structures · Revision
+          </p>
+
+          <p id="MemoryLoop_completesession_duration">
+            Planned Duration: 45 Minutes
+          </p>
+        </div>
+
+        <div class="MemoryLoop_completesession_container3">
+          <section id="MemoryLoop_completesession_section1">
+            <label for="MemoryLoop_completesession_input1">
+              Actual Study Time (Minutes)
+            </label>
+
+            <input
+              type="number"
+              id="MemoryLoop_completesession_input1"
+              name="actual_minutes"
+              placeholder="Enter actual study time"
+              min="0"
+              max="1440"
+              required
+            />
+          </section>
+
+          <p>Completion Status</p>
+
+          <section id="MemoryLoop_completesession_section2">
+            <label>
+              <input
+                type="radio"
+                name="completion_status"
+                value="completed"
+                required
+              />
+
+              Fully Completed
+            </label>
+
+            <label>
+              <input type="radio" name="completion_status" value="partial" />
+
+              Partially Completed
+            </label>
+
+            <label>
+              <input type="radio" name="completion_status" value="incomplete" />
+
+              Not Completed
+            </label>
+          </section>
+
+          <p>How well did you understand the topic?</p>
+
+          <section id="MemoryLoop_completesession_section3">
+            <label>
+              <input type="radio" name="understanding_level" value="1" />
+
+              <span>
+                <strong>😕</strong>
+                Poor
+              </span>
+            </label>
+
+            <label>
+              <input type="radio" name="understanding_level" value="2" />
+
+              <span>
+                <strong>😐</strong>
+                Average
+              </span>
+            </label>
+
+            <label>
+              <input type="radio" name="understanding_level" value="3" />
+
+              <span>
+                <strong>🙂</strong>
+                Good
+              </span>
+            </label>
+
+            <label>
+              <input type="radio" name="understanding_level" value="4" />
+
+              <span>
+                <strong>😊</strong>
+                Excellent
+              </span>
+            </label>
+          </section>
+
+          <section id="MemoryLoop_completesession_section4">
+            <p>Unfinished tasks will remain pending for further study.</p>
+          </section>
+        </div>
+
+        <div class="MemoryLoop_completesession_container4">
+          <button type="button" id="MemoryLoop_completesession_btn2">
+            Cancel
+          </button>
+
+          <button type="button" id="MemoryLoop_completesession_btn3">
+            Save Session
+          </button>
+        </div>
+      </form>
+    </dialog>
+    <script src="MemoryLoop_Popups.js"></script>
+  </body>
+</html>

@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOCK EXAM</title>
+    <link
+      rel="stylesheet"
+      href="C:\Users\sahil\OneDrive\Desktop\VScode\PROJECTS\MemoryLoop\FRONTEND_MEMORYLOOP\MemoryLoop.css"
+    />
+  </head>
+  <body>
+    <div class="MemoryLoop_mockexam_parent0" id="MemoryLoop_mockexam_parent0">
+      <div class="MemoryLoop_mockexam_container1">
+        <h1 id="MemoryLoop_mockexam_heading1">Your Examination Studio</h1>
+
+        <p id="MemoryLoop_mockexam_para1">
+          Prepare with confidence. Perform with understanding.
+        </p>
+      </div>
+
+      <div class="MemoryLoop_mockexam_container2">
+        <div class="MemoryLoop_mockexam_container2_1">
+          <h2 id="MemoryLoop_mockexam_heading2">Exam Configuration</h2>
+
+          <section id="MemoryLoop_mockexam_section1">
+            <label for="MemoryLoop_mockexam_select1"> Select Subject </label>
+
+            <select id="MemoryLoop_mockexam_select1">
+              <option value="">Select Subject</option>
+              <option value="DS">Data Structures</option>
+              <option value="DBMS">Database Management</option>
+              <option value="OS">Operating Systems</option>
+              <option value="CN">Computer Networks</option>
+            </select>
+          </section>
+
+          <section id="MemoryLoop_mockexam_section2">
+            <label for="MemoryLoop_mockexam_input1"> Examination Name </label>
+
+            <input
+              type="text"
+              id="MemoryLoop_mockexam_input1"
+              placeholder="Semester Examination"
+            />
+          </section>
+
+          <section id="MemoryLoop_mockexam_section3">
+            <label for="MemoryLoop_mockexam_input2">
+              Examination Duration (Minutes)
+            </label>
+
+            <input
+              type="number"
+              id="MemoryLoop_mockexam_input2"
+              min="1"
+              value="90"
+            />
+          </section>
+
+          <section id="MemoryLoop_mockexam_section4">
+            <h3>Topics to Include</h3>
+
+            <div class="MemoryLoop_mockexam_topics">
+              <label>
+                <input type="checkbox" value="Arrays" checked />
+                Arrays
+              </label>
+
+              <label>
+                <input type="checkbox" value="Linked Lists" checked />
+                Linked Lists
+              </label>
+
+              <label>
+                <input type="checkbox" value="Stacks and Queues" checked />
+                Stacks and Queues
+              </label>
+
+              <label>
+                <input type="checkbox" value="Sorting Algorithms" checked />
+                Sorting Algorithms
+              </label>
+
+              <label>
+                <input type="checkbox" value="Time Complexity" checked />
+                Time Complexity
+              </label>
+            </div>
+          </section>
+
+          <section id="MemoryLoop_mockexam_section5">
+            <label for="MemoryLoop_mockexam_input3">
+              Negative Marks per Incorrect MCQ
+            </label>
+
+            <input
+              type="number"
+              id="MemoryLoop_mockexam_input3"
+              min="0"
+              step="0.25"
+              value="0"
+            />
+
+            <p id="MemoryLoop_mockexam_para2">
+              Enter 0 if there is no negative marking.
+            </p>
+          </section>
+        </div>
+
+        <div class="MemoryLoop_mockexam_container2_2">
+          <h2 id="MemoryLoop_mockexam_heading3">Examination Pattern</h2>
+
+          <p id="MemoryLoop_mockexam_para3">
+            Define your university's question paper format.
+          </p>
+
+          <div id="MemoryLoop_mockexam_sections">
+            <div class="MemoryLoop_mockexam_pattern purple_pattern">
+              <div class="MemoryLoop_mockexam_patternhead">
+                <h3>Section A</h3>
+
+                <button
+                  type="button"
+                  class="MemoryLoop_mockexam_removebtn"
+                  aria-label="Remove Section A"
+                >
+                  ×
+                </button>
+              </div>
+
+              <label for="MemoryLoop_mockexam_type1"> Question Type </label>
+
+              <select
+                id="MemoryLoop_mockexam_type1"
+                class="MemoryLoop_mockexam_questiontype"
+              >
+                <option value="mcq" selected>Multiple Choice</option>
+                <option value="short_answer">Short Answer</option>
+                <option value="long_answer">Long Answer</option>
+              </select>
+
+              <div class="MemoryLoop_mockexam_patterninfo">
+                <section>
+                  <label for="MemoryLoop_mockexam_questions1">
+                    Number of Questions
+                  </label>
+
+                  <input
+                    type="number"
+                    id="MemoryLoop_mockexam_questions1"
+                    class="MemoryLoop_mockexam_questioncount"
+                    min="1"
+                    value="10"
+                  />
+                </section>
+
+                <section>
+                  <label for="MemoryLoop_mockexam_marks1">
+                    Marks per Question
+                  </label>
+
+                  <input
+                    type="number"
+                    id="MemoryLoop_mockexam_marks1"
+                    class="MemoryLoop_mockexam_questionmarks"
+                    min="1"
+                    value="1"
+                  />
+                </section>
+              </div>
+
+              <p class="MemoryLoop_mockexam_sectiontotal">
+                Section Total: <strong>10 Marks</strong>
+              </p>
+            </div>
+
+            <div class="MemoryLoop_mockexam_pattern blue_pattern">
+              <div class="MemoryLoop_mockexam_patternhead">
+                <h3>Section B</h3>
+
+                <button
+                  type="button"
+                  class="MemoryLoop_mockexam_removebtn"
+                  aria-label="Remove Section B"
+                >
+                  ×
+                </button>
+              </div>
+
+              <label for="MemoryLoop_mockexam_type2"> Question Type </label>
+
+              <select
+                id="MemoryLoop_mockexam_type2"
+                class="MemoryLoop_mockexam_questiontype"
+              >
+                <option value="mcq">Multiple Choice</option>
+                <option value="short_answer" selected>Short Answer</option>
+                <option value="long_answer">Long Answer</option>
+              </select>
+
+              <div class="MemoryLoop_mockexam_patterninfo">
+                <section>
+                  <label for="MemoryLoop_mockexam_questions2">
+                    Number of Questions
+                  </label>
+
+                  <input
+                    type="number"
+                    id="MemoryLoop_mockexam_questions2"
+                    class="MemoryLoop_mockexam_questioncount"
+                    min="1"
+                    value="5"
+                  />
+                </section>
+
+                <section>
+                  <label for="MemoryLoop_mockexam_marks2">
+                    Marks per Question
+                  </label>
+
+                  <input
+                    type="number"
+                    id="MemoryLoop_mockexam_marks2"
+                    class="MemoryLoop_mockexam_questionmarks"
+                    min="1"
+                    value="4"
+                  />
+                </section>
+              </div>
+
+              <p class="MemoryLoop_mockexam_sectiontotal">
+                Section Total: <strong>20 Marks</strong>
+              </p>
+            </div>
+
+            <div class="MemoryLoop_mockexam_pattern green_pattern">
+              <div class="MemoryLoop_mockexam_patternhead">
+                <h3>Section C</h3>
+
+                <button
+                  type="button"
+                  class="MemoryLoop_mockexam_removebtn"
+                  aria-label="Remove Section C"
+                >
+                  ×
+                </button>
+              </div>
+
+              <label for="MemoryLoop_mockexam_type3"> Question Type </label>
+
+              <select
+                id="MemoryLoop_mockexam_type3"
+                class="MemoryLoop_mockexam_questiontype"
+              >
+                <option value="mcq">Multiple Choice</option>
+                <option value="short_answer">Short Answer</option>
+                <option value="long_answer" selected>Long Answer</option>
+              </select>
+
+              <div class="MemoryLoop_mockexam_patterninfo">
+                <section>
+                  <label for="MemoryLoop_mockexam_questions3">
+                    Number of Questions
+                  </label>
+
+                  <input
+                    type="number"
+                    id="MemoryLoop_mockexam_questions3"
+                    class="MemoryLoop_mockexam_questioncount"
+                    min="1"
+                    value="2"
+                  />
+                </section>
+
+                <section>
+                  <label for="MemoryLoop_mockexam_marks3">
+                    Marks per Question
+                  </label>
+
+                  <input
+                    type="number"
+                    id="MemoryLoop_mockexam_marks3"
+                    class="MemoryLoop_mockexam_questionmarks"
+                    min="1"
+                    value="10"
+                  />
+                </section>
+              </div>
+
+              <p class="MemoryLoop_mockexam_sectiontotal">
+                Section Total: <strong>20 Marks</strong>
+              </p>
+            </div>
+          </div>
+
+          <button type="button" id="MemoryLoop_mockexam_btn1">
+            + Add Section
+          </button>
+
+          <div class="MemoryLoop_mockexam_container3">
+            <section>
+              <p>Total Questions</p>
+
+              <h2 id="MemoryLoop_mockexam_totalquestions">17</h2>
+            </section>
+
+            <section>
+              <p>Maximum Marks</p>
+
+              <h2 id="MemoryLoop_mockexam_totalmarks">50</h2>
+            </section>
+
+            <section>
+              <p>Duration</p>
+
+              <h2 id="MemoryLoop_mockexam_duration">90 min</h2>
+            </section>
+          </div>
+
+          <button type="button" id="MemoryLoop_mockexam_btn2">
+            ✧ Generate Mock Exam
+          </button>
+        </div>
+      </div>
+
+      <div class="MemoryLoop_mockexam_container4">
+        <h2 id="MemoryLoop_mockexam_heading4">Previously Generated Exams</h2>
+
+        <p id="MemoryLoop_mockexam_para4">
+          Revisit your examinations and track your improvement.
+        </p>
+
+        <div class="MemoryLoop_mockexam_container4_1">
+          <div class="MemoryLoop_mockexam_card purple_exam">
+            <div class="MemoryLoop_mockexam_paperarea">
+              <div class="MemoryLoop_mockexam_paper">
+                <h4>MEMORYLOOP</h4>
+
+                <h3>EXAM PAPER</h3>
+
+                <div class="MemoryLoop_mockexam_paperlines">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+                <div class="MemoryLoop_mockexam_papermarks">
+                  <strong>50</strong>
+                  <span>MARKS</span>
+                </div>
+              </div>
+            </div>
+
+            <h3>Data Structures</h3>
+
+            <p>Semester Mock Examination</p>
+
+            <div class="MemoryLoop_mockexam_cardinfo">
+              <span>90 Minutes</span>
+              <span>50 Marks</span>
+            </div>
+
+            <div class="MemoryLoop_mockexam_score">
+              <span>Latest Score</span>
+              <h2>78%</h2>
+            </div>
+
+            <button type="button" class="MemoryLoop_mockexam_startbtn">
+              Retake Exam →
+            </button>
+          </div>
+
+          <div class="MemoryLoop_mockexam_card blue_exam">
+            <div class="MemoryLoop_mockexam_paperarea">
+              <div class="MemoryLoop_mockexam_paper">
+                <h4>MEMORYLOOP</h4>
+
+                <h3>EXAM PAPER</h3>
+
+                <div class="MemoryLoop_mockexam_paperlines">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+                <div class="MemoryLoop_mockexam_papermarks">
+                  <strong>70</strong>
+                  <span>MARKS</span>
+                </div>
+              </div>
+            </div>
+
+            <h3>Database Management</h3>
+
+            <p>Semester Mock Examination</p>
+
+            <div class="MemoryLoop_mockexam_cardinfo">
+              <span>180 Minutes</span>
+              <span>70 Marks</span>
+            </div>
+
+            <div class="MemoryLoop_mockexam_score">
+              <span>Latest Score</span>
+              <h2>65%</h2>
+            </div>
+
+            <button type="button" class="MemoryLoop_mockexam_startbtn">
+              Retake Exam →
+            </button>
+          </div>
+
+          <div class="MemoryLoop_mockexam_card green_exam">
+            <div class="MemoryLoop_mockexam_paperarea">
+              <div class="MemoryLoop_mockexam_paper">
+                <h4>MEMORYLOOP</h4>
+
+                <h3>EXAM PAPER</h3>
+
+                <div class="MemoryLoop_mockexam_paperlines">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+                <div class="MemoryLoop_mockexam_papermarks">
+                  <strong>50</strong>
+                  <span>MARKS</span>
+                </div>
+              </div>
+            </div>
+
+            <h3>Operating Systems</h3>
+
+            <p>Semester Mock Examination</p>
+
+            <div class="MemoryLoop_mockexam_cardinfo">
+              <span>90 Minutes</span>
+              <span>50 Marks</span>
+            </div>
+
+            <div class="MemoryLoop_mockexam_score">
+              <span>Latest Score</span>
+              <h2>82%</h2>
+            </div>
+
+            <button type="button" class="MemoryLoop_mockexam_startbtn">
+              Retake Exam →
+            </button>
+          </div>
+
+          <div class="MemoryLoop_mockexam_card pink_exam">
+            <div class="MemoryLoop_mockexam_paperarea">
+              <div class="MemoryLoop_mockexam_paper">
+                <h4>MEMORYLOOP</h4>
+
+                <h3>EXAM PAPER</h3>
+
+                <div class="MemoryLoop_mockexam_paperlines">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+                <div class="MemoryLoop_mockexam_papermarks">
+                  <strong>70</strong>
+                  <span>MARKS</span>
+                </div>
+              </div>
+            </div>
+
+            <h3>Computer Networks</h3>
+
+            <p>Semester Mock Examination</p>
+
+            <div class="MemoryLoop_mockexam_cardinfo">
+              <span>180 Minutes</span>
+              <span>70 Marks</span>
+            </div>
+
+            <div class="MemoryLoop_mockexam_score">
+              <span>Latest Score</span>
+              <h2>—</h2>
+            </div>
+
+            <button type="button" class="MemoryLoop_mockexam_startbtn">
+              Start Exam →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
